@@ -1,7 +1,7 @@
 {
-  "versionCode": 160,
-  "versionName": "1.6",
-  "changelog": "تحوت اتنقل لاسم جديد: نزّل النسخة الجديدة وامسح القديمة (الحساب والمحادثات القديمة مش بتتنقل).\nإصلاح مسح المحادثات وقايمة محادثاتي وتحسين الصور والصوت.",
+  "versionCode": 170,
+  "versionName": "1.7",
+  "changelog": "ويندوز: Thoth.exe بقى برنامج تثبيت حقيقي بإختصار على سطح المكتب وقايمة ابدأ. شاشة دخول جديدة للكمبيوتر.",
   "apk": "https://github.com/momo1144-mo/thoth/releases/latest/download/Thoth.apk",
   "exe": "https://github.com/momo1144-mo/thoth/releases/latest/download/Thoth.exe",
   "page": "https://github.com/momo1144-mo/thoth/releases/latest"
