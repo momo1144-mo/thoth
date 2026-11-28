@@ -1,8 +1,8 @@
 {
-  "versionCode": 210,
-  "versionName": "2.1",
-  "changelog": "تحوت 2.1: شعار تحوت الجديد وثيم برونزي وذهبي بخلفية منقوشة بإضاءة جانبية أقوى.\nأيقونة تحوت الجديدة على ويندوز وأندرويد.\nإصلاح عرض الهيدر بعرض الشاشة.",
-  "apk": "https://github.com/momo1144-mo/thoth/releases/download/v2.1/Thoth-2.1.apk",
-  "exe": "https://github.com/momo1144-mo/thoth/releases/download/v2.1/Thoth-Setup-2.1.exe",
+  "versionCode": 220,
+  "versionName": "2.2",
+  "changelog": "تحوت 2.2: إصلاح تحديث الموقع والتطبيق، الكاش القديم بيتمسح لوحده والصفحة بتتحدّث من النت الأول.\nنفس شكل 2.1 بالثيم البرونزي والذهبي.",
+  "apk": "https://github.com/momo1144-mo/thoth/releases/download/v2.2/Thoth-2.2.apk",
+  "exe": "https://github.com/momo1144-mo/thoth/releases/download/v2.2/Thoth-Setup-2.2.exe",
   "page": "https://momo1144-mo.github.io/thoth-download/"
 }
