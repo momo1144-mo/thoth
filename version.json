@@ -1,8 +1,8 @@
 {
-  "versionCode": 170,
-  "versionName": "1.7",
-  "changelog": "ويندوز: Thoth.exe بقى برنامج تثبيت حقيقي بإختصار على سطح المكتب وقايمة ابدأ. شاشة دخول جديدة للكمبيوتر.",
-  "apk": "https://github.com/momo1144-mo/thoth/releases/latest/download/Thoth.apk",
-  "exe": "https://github.com/momo1144-mo/thoth/releases/latest/download/Thoth.exe",
-  "page": "https://github.com/momo1144-mo/thoth/releases/latest"
+  "versionCode": 180,
+  "versionName": "1.8",
+  "changelog": "تحوت 1.8: تسجيل الدخول بإيميل حقيقي مع رسالة تأكيد، ونفس الحساب على الموقع وأندرويد وويندوز.\nتحسينات في شكل شاشة الكمبيوتر.\nأسماء ملفات التحميل بقت بالنسخة، وفي صفحة تحميل مستقلة.",
+  "apk": "https://github.com/momo1144-mo/thoth/releases/download/v1.8/Thoth-1.8.apk",
+  "exe": "https://github.com/momo1144-mo/thoth/releases/download/v1.8/Thoth-Setup-1.8.exe",
+  "page": "https://momo1144-mo.github.io/thoth-download/"
 }
