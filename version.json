@@ -1,7 +1,7 @@
 {
-  "versionCode": 100,
-  "versionName": "1.0",
-  "changelog": "الإصدار الأول من تحوت.",
+  "versionCode": 150,
+  "versionName": "1.5",
+  "changelog": "قايمة محادثاتي، تحسين الصور، صوت أونلاين، وقسم تحميل التطبيق. حدّث من الرابط.",
   "apk": "https://github.com/momo1144-mo/thoth/releases/latest/download/Thoth.apk",
   "exe": "https://github.com/momo1144-mo/thoth/releases/latest/download/Thoth.exe",
   "page": "https://github.com/momo1144-mo/thoth/releases/latest"
