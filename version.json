@@ -1,8 +1,8 @@
 {
-  "versionCode": 220,
-  "versionName": "2.2",
-  "changelog": "تحوت 2.2: إصلاح تحديث الموقع والتطبيق، الكاش القديم بيتمسح لوحده والصفحة بتتحدّث من النت الأول.\nنفس شكل 2.1 بالثيم البرونزي والذهبي.",
-  "apk": "https://github.com/momo1144-mo/thoth/releases/download/v2.2/Thoth-2.2.apk",
-  "exe": "https://github.com/momo1144-mo/thoth/releases/download/v2.2/Thoth-Setup-2.2.exe",
+  "versionCode": 240,
+  "versionName": "2.4",
+  "changelog": "تحوت 2.4: خلفية جديدة منقوشة بالنقوش على الحيطة بلون البني بتاع الشعار مع توهّج هادي متحرّك.",
+  "apk": "https://github.com/momo1144-mo/thoth/releases/download/v2.4/Thoth-2.4.apk",
+  "exe": "https://github.com/momo1144-mo/thoth/releases/download/v2.4/Thoth-Setup-2.4.exe",
   "page": "https://momo1144-mo.github.io/thoth-download/"
 }
