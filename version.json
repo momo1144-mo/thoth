@@ -1,8 +1,8 @@
 {
-  "versionCode": 260,
-  "versionName": "2.6",
-  "changelog": "تحوت 2.6: خطط Basic وPro وMax وزرار ترقية الخطة، وبانر تحوت كود. الأندرويد نسخة جديدة بتنزل جنب القديمة.",
-  "apk": "https://github.com/momo1144-mo/thoth/releases/download/v2.6/Thoth-2.6.apk",
-  "exe": "https://github.com/momo1144-mo/thoth/releases/download/v2.6/Thoth-Setup-2.6.exe",
+  "versionCode": 270,
+  "versionName": "2.7",
+  "changelog": "تحوت 2.7: دخول تحوت كود بالإيميل وكلمة السر بدون أكواد، الصوت لخطة Max وUltra، وقراءة أدق للاشتراك.",
+  "apk": "https://github.com/momo1144-mo/thoth/releases/download/v2.7/Thoth-2.7.apk",
+  "exe": "https://github.com/momo1144-mo/thoth/releases/download/v2.7/Thoth-Setup-2.7.exe",
   "page": "https://momo1144-mo.github.io/thoth-download/"
 }
