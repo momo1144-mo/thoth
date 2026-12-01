@@ -1,8 +1,8 @@
 {
-  "versionCode": 310,
-  "versionName": "3.1.0",
-  "changelog": "تحوت 3.1: باقتك بتتغير في ثانية من غير ما تقفل التطبيق، وفتح التطبيق بقى أخف وأسرع، وتحسينات في ثبات الإجابات.",
-  "apk": "https://github.com/momo1144-mo/thoth/releases/download/v3.1.0/Thoth-3.1.0.apk",
-  "exe": "https://github.com/momo1144-mo/thoth/releases/download/v3.1.0/Thoth-Setup-3.1.0.exe",
+  "versionCode": 320,
+  "versionName": "3.2.0",
+  "changelog": "تحوت 3.2: تصميم جديد بالكامل بألوان دخانية وبنية ودهبي، وتجربة أنضف في المحادثة من غير أزرار التقييم.",
+  "apk": "https://github.com/momo1144-mo/thoth/releases/download/v3.2.0/Thoth-3.2.0.apk",
+  "exe": "https://github.com/momo1144-mo/thoth/releases/download/v3.2.0/Thoth-Setup-3.2.0.exe",
   "page": "https://momo1144-mo.github.io/thoth-download/"
 }
