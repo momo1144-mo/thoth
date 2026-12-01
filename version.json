@@ -1,8 +1,8 @@
 {
-  "versionCode": 270,
-  "versionName": "2.7",
-  "changelog": "تحوت 2.7: دخول تحوت كود بالإيميل وكلمة السر بدون أكواد، الصوت لخطة Max وUltra، وقراءة أدق للاشتراك.",
-  "apk": "https://github.com/momo1144-mo/thoth/releases/download/v2.7/Thoth-2.7.apk",
-  "exe": "https://github.com/momo1144-mo/thoth/releases/download/v2.7/Thoth-Setup-2.7.exe",
+  "versionCode": 290,
+  "versionName": "2.9",
+  "changelog": "تحوت 2.9: إجابات أحدث وأدق، Max وUltra بنفس قوة الموديل، شيلنا توليد الصور، وخلفية أنضف.",
+  "apk": "https://github.com/momo1144-mo/thoth/releases/download/v2.9/Thoth-2.9.apk",
+  "exe": "https://github.com/momo1144-mo/thoth/releases/download/v2.9/Thoth-Setup-2.9.exe",
   "page": "https://momo1144-mo.github.io/thoth-download/"
 }
