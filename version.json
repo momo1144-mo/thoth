@@ -1,8 +1,8 @@
 {
-  "versionCode": 320,
-  "versionName": "3.2.0",
-  "changelog": "تحوت 3.2: تصميم جديد بالكامل بألوان دخانية وبنية ودهبي، وتجربة أنضف في المحادثة من غير أزرار التقييم.",
-  "apk": "https://github.com/momo1144-mo/thoth/releases/download/v3.2.0/Thoth-3.2.0.apk",
-  "exe": "https://github.com/momo1144-mo/thoth/releases/download/v3.2.0/Thoth-Setup-3.2.0.exe",
+  "versionCode": 321,
+  "versionName": "3.2.1",
+  "changelog": "تحوت 3.2.1: إجابات أنضف من غير كلام مكسور ولا أسماء أدوات، بحث أسرع بيشتغل لو السؤال محتاجه بس، رد مباشر على أي سؤال من غير تحويل لمواقع، ومصادر مرتبطة بسؤالك فعلاً.",
+  "apk": "https://github.com/momo1144-mo/thoth/releases/download/v3.2.1/Thoth-3.2.1.apk",
+  "exe": "https://github.com/momo1144-mo/thoth/releases/download/v3.2.1/Thoth-Setup-3.2.1.exe",
   "page": "https://momo1144-mo.github.io/thoth-download/"
 }
