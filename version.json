@@ -1,8 +1,8 @@
 {
-  "versionCode": 300,
-  "versionName": "3.0",
-  "changelog": "تحوت 3.0: إصلاح مشكلة إشعار التحديث المتكرر، أنيميشن تفكير جديد بعين حورس في فقاعة واحدة بتتحول لفقاعة الرد، أسلوب ردود أقرب للإنسان من غير عناوين، وحماية من الكلمات الغريبة في الإجابات.",
-  "apk": "https://github.com/momo1144-mo/thoth/releases/download/v3.0/Thoth-3.0.apk",
-  "exe": "https://github.com/momo1144-mo/thoth/releases/download/v3.0/Thoth-Setup-3.0.exe",
+  "versionCode": 301,
+  "versionName": "3.0.1",
+  "changelog": "تحوت 3.0.1: إصلاح مؤشر «تحوت بيفكر» — مفيش فقاعة فاضية قبل الإجابة، والمؤشر من غير أي إيموجي أو رموز وبنفس الكلمة ثابتة حتى أثناء البحث في النت.",
+  "apk": "https://github.com/momo1144-mo/thoth/releases/download/v3.0.1/Thoth-3.0.1.apk",
+  "exe": "https://github.com/momo1144-mo/thoth/releases/download/v3.0.1/Thoth-Setup-3.0.1.exe",
   "page": "https://momo1144-mo.github.io/thoth-download/"
 }
