@@ -1,8 +1,8 @@
 {
-  "versionCode": 303,
-  "versionName": "3.0.3",
-  "changelog": "تحوت 3.0.3: باقتي Pro وMax بقوا أشطر — إجابات أعمق وتفكير أحسن في الأسئلة الصعبة، ولو طريق مش متاح تحوت بينقل لطريق تاني لوحده عشان الإجابة توصلك صح دايماً.",
-  "apk": "https://github.com/momo1144-mo/thoth/releases/download/v3.0.3/Thoth-3.0.3.apk",
-  "exe": "https://github.com/momo1144-mo/thoth/releases/download/v3.0.3/Thoth-Setup-3.0.3.exe",
+  "versionCode": 310,
+  "versionName": "3.1.0",
+  "changelog": "تحوت 3.1: باقتك بتتغير في ثانية من غير ما تقفل التطبيق، وفتح التطبيق بقى أخف وأسرع، وتحسينات في ثبات الإجابات.",
+  "apk": "https://github.com/momo1144-mo/thoth/releases/download/v3.1.0/Thoth-3.1.0.apk",
+  "exe": "https://github.com/momo1144-mo/thoth/releases/download/v3.1.0/Thoth-Setup-3.1.0.exe",
   "page": "https://momo1144-mo.github.io/thoth-download/"
 }
