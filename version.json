@@ -1,8 +1,8 @@
 {
-  "versionCode": 323,
-  "versionName": "3.2.3",
-  "changelog": "تحوت 3.2.3: البحث شغال في كل الباقات ولكل سؤال بشكل أثبت، إصلاح سبب رسالة «تحوت مش رايق» (سلسلة المحركات البديلة بتكمل لحد ما حد يرد ومحرك احتياطي أخير لكل الباقات)، وتحوت دلوقتي بيعرّف نفسه: أول ذكاء اصطناعي بورسعيدي.",
-  "apk": "https://github.com/momo1144-mo/thoth/releases/download/v3.2.3/Thoth-3.2.3.apk",
+  "versionCode": 330,
+  "versionName": "3.3.0",
+  "changelog": "تحوت 3.3.0: توليد الصور جوه الشات لباقات Pro وMax وUltra، بحث بعمق بانيميشن جديد، وإصلاح ظهور الفقاعة قبل الرد.",
+  "apk": "https://github.com/momo1144-mo/thoth/releases/download/v3.3.0/Thoth-3.3.0.apk",
   "exe": "https://github.com/momo1144-mo/thoth/releases/download/v3.2.3/Thoth-Setup-3.2.3.exe",
   "page": "https://momo1144-mo.github.io/thoth-download/"
 }
