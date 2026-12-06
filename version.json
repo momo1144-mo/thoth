@@ -1,8 +1,8 @@
 {
-  "versionCode": 333,
-  "versionName": "3.3.3",
-  "changelog": "تحوت 3.3.3: بحث أدق عن الحقائق زي مين مدير إدارة كذا، وبحث أعمق على Max وUltra.",
-  "apk": "https://github.com/momo1144-mo/thoth/releases/download/v3.3.3/Thoth-3.3.3.apk",
-  "exe": "https://github.com/momo1144-mo/thoth/releases/download/v3.3.3/Thoth-Setup-3.3.3.exe",
+  "versionCode": 341,
+  "versionName": "3.4.1",
+  "changelog": "تحوت 3.4.1: اللوجو بقى بيطلع بالاسم اللي انت كتبته، وصورة الشات بقت بحجم مناسب وتتفتح كبيرة لما تدوس عليها.",
+  "apk": "https://github.com/momo1144-mo/thoth/releases/download/v3.4.1/Thoth-3.4.1.apk",
+  "exe": "https://github.com/momo1144-mo/thoth/releases/download/v3.4.1/Thoth-Setup-3.4.1.exe",
   "page": "https://momo1144-mo.github.io/thoth-download/"
 }
