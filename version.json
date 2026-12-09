@@ -1,8 +1,8 @@
 {
-  "versionCode": 341,
-  "versionName": "3.4.1",
-  "changelog": "تحوت 3.4.1: اللوجو بقى بيطلع بالاسم اللي انت كتبته، وصورة الشات بقت بحجم مناسب وتتفتح كبيرة لما تدوس عليها.",
-  "apk": "https://github.com/momo1144-mo/thoth/releases/download/v3.4.1/Thoth-3.4.1.apk",
-  "exe": "https://github.com/momo1144-mo/thoth/releases/download/v3.4.1/Thoth-Setup-3.4.1.exe",
+  "versionCode": 342,
+  "versionName": "3.4.2",
+  "changelog": "تحوت 3.4.2: الردود بقت أسرع. في Max وUltra الموديل الأساسي بقى الأسرع، ولو موديل اتأخر بيبدأ اللي بعده بدل ما يستنى. Basic في التطبيقات بقى أسرع كمان.",
+  "apk": "https://github.com/momo1144-mo/thoth/releases/download/v3.4.2/Thoth-3.4.2.apk",
+  "exe": "https://github.com/momo1144-mo/thoth/releases/download/v3.4.2/Thoth-Setup-3.4.2.exe",
   "page": "https://momo1144-mo.github.io/thoth-download/"
 }
