@@ -1,8 +1,8 @@
 {
-  "versionCode": 343,
-  "versionName": "3.4.3",
-  "changelog": "تحوت 3.4.3: الردود بقت منسقة — لو الرد بيعدد أسماء أو عناصر بتظهر كقايمة مرتبة. Basic رد قصير بس كامل المعلومة، Pro رد متوسط، وUltra أطول وأدق رد. وإصلاح مهم: الرد بيتحفظ في المحادثة اللي سألت فيها.",
-  "apk": "https://github.com/momo1144-mo/thoth/releases/download/v3.4.3/Thoth-3.4.3.apk",
-  "exe": "https://github.com/momo1144-mo/thoth/releases/download/v3.4.3/Thoth-Setup-3.4.3.exe",
+  "versionCode": 344,
+  "versionName": "3.4.4",
+  "changelog": "تحوت 3.4.4: البحث بقى أوسع — لو دجّل وبينج مش راجعين بنتيجة بيدور على ياهو كمان. الرد مبقاش يقول اسم مش موجود في المصادر اللي قريها، ومبقاش يسيب جمل إنجليزي جوه رد عربي. وإصلاح مهم: أسئلة البحث كانت بترجع «تحوت مشغول شوية» — اتصلحت.",
+  "apk": "https://github.com/momo1144-mo/thoth/releases/download/v3.4.4/Thoth-3.4.4.apk",
+  "exe": "https://github.com/momo1144-mo/thoth/releases/download/v3.4.4/Thoth-Setup-3.4.4.exe",
   "page": "https://momo1144-mo.github.io/thoth-download/"
 }
